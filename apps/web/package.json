@@ -1,0 +1,30 @@
+{
+    "name": "@access-request-assignment/web",
+    "version": "0.0.0",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@access-request-assignment/shared": "*",
+        "@tanstack/react-query": "^5",
+        "@workspace/ui": "*",
+        "lucide-react": "^0.577",
+        "react": "^19",
+        "react-dom": "^19",
+        "react-hook-form": "^7.72.0",
+        "react-router-dom": "^7"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4",
+        "@types/node": "^25",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "@vitejs/plugin-react": "^5",
+        "typescript": "^5",
+        "vite": "^7"
+    }
+}

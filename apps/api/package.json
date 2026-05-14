@@ -1,0 +1,27 @@
+{
+    "name": "@access-request-assignment/api",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc",
+        "seed": "tsx src/db/seed.ts"
+    },
+    "dependencies": {
+        "@fastify/cors": "^10",
+        "@fastify/jwt": "^9",
+        "@access-request-assignment/shared": "*",
+        "bcrypt": "^5",
+        "better-sqlite3": "^11",
+        "fastify": "^5",
+        "fastify-plugin": "^5.1.0",
+        "kysely": "^0.27"
+    },
+    "devDependencies": {
+        "@types/bcrypt": "^5",
+        "@types/better-sqlite3": "^7",
+        "tsx": "^4",
+        "typescript": "^5"
+    }
+}
